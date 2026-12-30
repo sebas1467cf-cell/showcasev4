@@ -239,7 +239,7 @@ void ShowcasePlayLayer::togglePracticeMode(bool enabled) {
     if (auto* menu = m_fields->menu.get()) menu->changed();
   }
 
-  PlayLayer::togglePracticeMode(enabled);
+  PlayLayer::togglePracticeMode(false);
 }
 
 void ShowcasePlayLayer::destroyPlayer(PlayerObject* player, GameObject* object) {
